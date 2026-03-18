@@ -1,0 +1,15 @@
+
+> temp23@0.1.0 lint
+> eslint
+
+
+D:\TRINIX\PROJECTS\DEVX ELEMENTS\TRAVEL\temp23\src\components\Header.tsx
+  39:11  error  Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages  @next/next/no-html-link-for-pages
+
+D:\TRINIX\PROJECTS\DEVX ELEMENTS\TRAVEL\temp23\src\components\Hero.tsx
+   99:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  102:17  warning  Unused eslint-disable directive (no problems were reported from '@next/next/no-img-element')
+
+Γ£û 3 problems (1 error, 2 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+
